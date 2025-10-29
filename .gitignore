@@ -1,0 +1,92 @@
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+
+# Large files and archives
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Media files
+*.mp3
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.wav
+*.aac
+*.ogg
+*.webm
+*.m4a
+*.m4v
+*.mpg
+*.mpeg
+*.mkv
+
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.svg
+*.webp
+*.ico
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+*.swp
+*.swo
+*.tmp
+*.temp
+
+# Laravel specific
+/storage/logs/*.log
+/storage/app/*.log
+/storage/framework/cache/data/*.php
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# Composer
+composer.phar
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# User data files (should not be in repo)
+user data.txt
+
+# Exclude specific large files
+Academy.zip
+backup 1.zip

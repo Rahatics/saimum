@@ -1,0 +1,69 @@
+Field Comparison: user data.txt vs Database
+
+Fields in user data.txt:
+1. আবেদনের তারিখ (application_date) - EXISTS in database
+2. ছবি (student_photo) - EXISTS in database
+3. শিক্ষার্থীর নাম (বাংলায়) (name_bn) - EXISTS in database
+4. শিক্ষার্থীর নাম (ইংরেজিতে) (name) - EXISTS in database
+5. পিতার নাম (বাংলায়) (father_name_bn) - EXISTS in database
+6. পিতার নাম (ইংরেজিতে) (father_name_en) - EXISTS in database
+7. পিতার পেশা (father_occupation) - EXISTS in database
+8. মোবাইল (পিতার) (father_mobile) - EXISTS in database
+9. মাতার নাম (বাংলায়) (mother_name_bn) - EXISTS in database
+10. মাতার নাম (ইংরেজিতে) (mother_name_en) - EXISTS in database
+11. মাতার পেশা (mother_occupation) - EXISTS in database
+12. মোবাইল (মাতার) (mother_mobile) - EXISTS in database
+13. কর্মশালায় উত্তীর্ণের তারিখ (workshop_completion_date) - EXISTS in database
+14. কর্মশালায় উত্তীর্ণের বিষয় (workshop_completion_subject) - EXISTS in database
+15. রেজিঃ নং (workshop_registration_no) - EXISTS in database
+16. স্টুডেন্ট আইডি নম্বর (student_id) - EXISTS in database
+17. যে যে বিষয়ে আগ্রহ (interested_subjects) - EXISTS in database
+18. যে যে বিষয়ের শিক্ষার্থী (student_subjects) - EXISTS in database
+19. যে বিভাগের শিক্ষার্থী (student_department) - EXISTS in database
+20. ভূমিকা (role) (user_role) - EXISTS in database
+21. জাতীয় পরিচয় পত্র/ জন্ম নিবন্ধন নম্বর (national_id_birth_reg_no) - EXISTS in database
+22. গ্রাম/মহল্লা (current_village) - EXISTS in database (current_village)
+23. বাড়ি নং (current_house_no) - EXISTS in database
+24. সড়ক নং (current_road_no) - EXISTS in database
+25. ডাকঘর (current_post_office) - EXISTS in database
+26. উপজেলা (current_upazila) - EXISTS in database
+27. জেলা (current_district) - EXISTS in database
+28. বিভাগ (current_division) - EXISTS in database
+29. গ্রাম/মহল্লা (permanent_village) - EXISTS in database (permanent_village)
+30. বাড়ি নং (permanent_house_no) - EXISTS in database (permanent_house_no)
+31. সড়ক নং (permanent_road) - EXISTS in database
+32. ডাকঘর (permanent_post_office) - EXISTS in database
+33. উপজেলা (permanent_upazila) - EXISTS in database
+34. জেলা (permanent_district) - EXISTS in database
+35. বিভাগ (permanent_division) - EXISTS in database
+36. জন্ম তারিখ (date_of_birth) - EXISTS in database
+37. ধর্ম (religion) - EXISTS in database
+38. লিঙ্গ (gender) - EXISTS in database
+39. জাতীয়তা (nationality) - EXISTS in database
+40. রক্তের গ্রুপ (blood_group) - EXISTS in database
+41. শিক্ষা প্রতিষ্ঠান (educational_institution) - EXISTS in database
+42. শ্রেণি/বর্ষ (class_year) - EXISTS in database
+43. রোল (roll) - EXISTS in database
+44. বিভাগ/বিষয় (department_subject) - EXISTS in database
+45. মোবাইল (অফলাইন) (mobile_offline) - EXISTS in database
+46. মোবাইল (অনলাইন) (mobile_online) - EXISTS in database
+47. ই-মেইল (email) - EXISTS in database
+48. ফেসবুক আইডি (facebook_id) - EXISTS in database
+49. পেমেন্টের তারিখ (payment_date) - EXISTS in database
+50. পেমেন্ট মাধ্যম (payment_method) - EXISTS in database
+51. লেনদেন আইডি (transaction_id) - EXISTS in database
+52. পেমেন্ট স্ট্যাটাস (payment_status) - EXISTS in database
+53. ডিউ পরিশোধের তারিখ (due_payment_date) - EXISTS in database
+54. ট্রান্সক্রিপ্ট/সার্টিফিকেট আপলোড (transcript_certificate_upload) - EXISTS in database
+55. পূর্বের কর্মসূচির অংশগ্রহণ (previous_event_participation) - EXISTS in database
+56. বিশেষ দক্ষতা (special_skills) - EXISTS in database
+57. প্রশংসাপত্র (certificates_of_appreciation) - EXISTS in database
+58. মন্তব্য (comments) - EXISTS in database
+
+Missing Fields in Database:
+None - All fields from user data.txt now exist in the database
+
+Summary:
+- Total fields in user data.txt: 58
+- Fields that exist in database: 58
+- Fields missing from database: 0
